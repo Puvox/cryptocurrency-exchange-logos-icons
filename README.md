@@ -3,9 +3,9 @@
 This repository tries to provide the icons and logos for top crypto exchanges, by placing them on CDN, so developers can use them easily. The naming convention of exchanges is based on [CCXT](https://github.com/ccxt/ccxt), so the exchange-ids are same as in CCXT.
 
 # CDN
-Usage (in production): `https://cdn.jsdelivr.net/gh/puvox/cryptocurrency-exchange-logos-icons@latest/icons/png/64/binance.png`
+Usage (in production): `https://cdn.jsdelivr.net/gh/Puvox/cryptocurrency-exchange-logos-icons@latest/icons/png/64/binance.png`
 
-For viewing (only in development) purposes, see: `https://raw.githubusercontent.com/puvox/cryptocurrency-exchange-logos-icons/refs/heads/main/icons/png/64/binance.png`
+For viewing (only in development) purposes, see: `https://raw.githubusercontent.com/Puvox/cryptocurrency-exchange-logos-icons/refs/heads/main/icons/png/64/binance.png`
 
 
 # formats
